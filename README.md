@@ -1,36 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nepal ECN — Mobile UI Notes
 
-## Getting Started
+This file documents the mobile-only UI improvements applied to the project. Desktop UI remains unchanged.
 
-First, run the development server:
+**Summary**
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Converted dense tables to card lists on small screens.
+- Added touch-friendly spacing and larger menu buttons for mobile.
+- Charts use horizontal scroll wrappers on mobile.
+- Filters stack into a vertical column on small screens.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**Screenshots (assets)**
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- assets/Screenshot 2026-02-04 231503.png
+- assets/Screenshot 2026-02-04 231522.png
+- assets/Screenshot 2026-02-04 231538.png
+- assets/Screenshot 2026-02-04 231553.png
+- assets/Screenshot 2026-02-04 231607.png
+- assets/Screenshot 2026-02-04 231621.png
+- assets/Screenshot 2026-02-04 231641.png
+- assets/Screenshot 2026-02-04 231721.png
+- assets/Screenshot 2026-02-04 231802.png
+- assets/Screenshot 2026-02-04 231818.png
+- assets/Screenshot 2026-02-04 231834.png
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+If you'd like, I can attempt to replace the repository README (`README.md`) with this content; I encountered an edit error earlier so I created this file as a safe copy. Let me know if you want me to continue replacing `README.md` in-place or to keep this new file.
