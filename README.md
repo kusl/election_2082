@@ -11,16 +11,16 @@ This file documents the mobile-only UI improvements applied to the project. Desk
 
 **Screenshots (assets)**
 
-- assets/Screenshot 2026-02-04 231503.png
-- assets/Screenshot 2026-02-04 231522.png
-- assets/Screenshot 2026-02-04 231538.png
-- assets/Screenshot 2026-02-04 231553.png
-- assets/Screenshot 2026-02-04 231607.png
-- assets/Screenshot 2026-02-04 231621.png
-- assets/Screenshot 2026-02-04 231641.png
-- assets/Screenshot 2026-02-04 231721.png
-- assets/Screenshot 2026-02-04 231802.png
-- assets/Screenshot 2026-02-04 231818.png
-- assets/Screenshot 2026-02-04 231834.png
+- ![screenshot](assets/Screenshot%202026-02-04%20231503.png)
+- ![screenshot](assets/Screenshot%202026-02-04%20231522.png)
+- ![screenshot](assets/Screenshot%202026-02-04%20231538.png)
+- ![screenshot](assets/Screenshot%202026-02-04%20231553.png)
+- ![screenshot](assets/Screenshot%202026-02-04%20231607.png)
+- ![screenshot](assets/Screenshot%202026-02-04%20231621.png)
+- ![screenshot](assets/Screenshot%202026-02-04%20231641.png)
+- ![screenshot](assets/Screenshot%202026-02-04%20231721.png)
+- ![screenshot](assets/Screenshot%202026-02-04%20231802.png)
+- ![screenshot](assets/Screenshot%202026-02-04%20231818.png)
+- ![screenshot](assets/Screenshot%202026-02-04%20231834.png)
 
 If you'd like, I can attempt to replace the repository README (`README.md`) with this content; I encountered an edit error earlier so I created this file as a safe copy. Let me know if you want me to continue replacing `README.md` in-place or to keep this new file.
